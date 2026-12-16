@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+spring:
+  main:
+    banner-mode: off
+  ai:
+    mcp:
+      server:
+        name: engineering-flow
+        version: 0.1.0
+        type: SYNC
+        protocol: STREAMABLE
+        instructions: >
+          Follow the company's engineering flow: get_context first; question the idea with get_spec_questions;
+          write the design with get_design_template and get it approved by the developer; split big changes with
+          get_split_guide; code one vertical part with its tests on its own branch; run get_check_commands until
+          everything passes; review with get_review_checklist; open a small pull request.
+
+engineering-flow:
+  rules-folder: rules
